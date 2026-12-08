@@ -59,7 +59,6 @@ Patreon and other providers are deferred (D3). They will be added later through 
 - A maintainer dashboard, accounts or keys.
 - Payment processing.
 - Tamper-proofing of client-side checks. Backends that need a trustworthy answer use §6.4.
-- Bountyhunt, which has been removed entirely.
 
 ## 2. Vocabulary
 
